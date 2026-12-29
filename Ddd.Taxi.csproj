@@ -8,10 +8,10 @@
     <LangVersion>latestmajor</LangVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.0" />
-    <PackageReference Include="NUnit" Version="3.14.0" />
-    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
+    <Compile Remove="Ddd.Taxi.Tests\**" />
+    <None Remove="Ddd.Taxi.Tests\**" />
+    <EmbeddedResource Remove="Ddd.Taxi.Tests\**" />
+    <Content Remove="Ddd.Taxi.Tests\**" />
+    <EditorConfigFiles Remove="Ddd.Taxi.Tests\**" />
   </ItemGroup>
 </Project>

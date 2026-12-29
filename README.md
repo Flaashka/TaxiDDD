@@ -24,6 +24,8 @@ dotnet test Ddd.Taxi.sln
 | [TaxiApi.cs](Domain/TaxiApi.cs) | Операции над заказом и форматирование сводки. |
 | [DriversRepository.cs](Domain/DriversRepository.cs) | Учебная заглушка, которая возвращает водителя с идентификатором `15`. |
 | [Entity.cs](Infrastructure/Entity.cs) и [ValueType.cs](Infrastructure/ValueType.cs) | Базовые классы для сущностей с идентификатором и объектов, сравниваемых по значениям свойств. |
-| [TaxiOrder_Should.cs](Domain/TaxiOrder_Should.cs) и [ValueType_Tests.cs](Infrastructure/ValueType_Tests.cs) | Примеры сценариев заказа и проверки равенства объектов-значений. |
+| [TaxiOrder_Should.cs](Ddd.Taxi.Tests/TaxiOrder_Should.cs) и [ValueType_Tests.cs](Ddd.Taxi.Tests/ValueType_Tests.cs) | Примеры сценариев заказа и проверки равенства объектов-значений. |
 
 Заказ и водитель наследуются от `Entity<int>`. Адрес, имя человека и данные автомобиля реализованы как объекты-значения.
+
+Тесты находятся в отдельном проекте [Ddd.Taxi.Tests](Ddd.Taxi.Tests/Ddd.Taxi.Tests.csproj) — основной проект `Ddd.Taxi.csproj` содержит только производный код.
